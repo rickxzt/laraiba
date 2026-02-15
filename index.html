@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Lara 💗</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Georgia', serif;
+    background: linear-gradient(135deg, #ff9acb, #ffb6d9, #ffcce6);
+    overflow-x: hidden;
+    color: #4a0033;
+}
+
+/* Música */
+iframe {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    border: none;
+    z-index: 1000;
+}
+
+/* Título */
+.titulo {
+    margin-top: 120px;
+    text-align: center;
+    font-size: 48px;
+    font-weight: bold;
+    color: #8b004f;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+}
+
+/* Carta */
+.carta {
+    max-width: 900px;
+    margin: 40px auto;
+    background: rgba(255,255,255,0.92);
+    padding: 50px;
+    border-radius: 25px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.25);
+    font-size: 19px;
+    line-height: 1.9;
+    position: relative;
+    z-index: 2;
+}
+
+/* Frase final destacada */
+.final {
+    margin-top: 50px;
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+    color: #b0005a;
+}
+
+/* Rosas */
+.rosa {
+    position: fixed;
+    top: -100px;
+    width: 40px;
+    pointer-events: none;
+    animation: cair linear forwards;
+    z-index: 1;
+}
+
+@keyframes cair {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0.8;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<iframe src="https://open.spotify.com/embed/track/0U9jNoTJeTxXToakhsb7pV?utm_source=generator"></iframe>
+
+<div class="titulo">Para Lara 💗</div>
+
+<div class="carta">
+
+Oi lara, escrevi esse texto tanto para me desculpar quanto para falar algumas coisas que eu já queria ter dito há um tempo. Eu te admiro muito como pessoa e acho você uma garota incrível.
+
+Eu sei que errei. E não foram poucos erros, eu pisei na bola várias vezes com você. Mas eu queria, pelo menos, a chance de conversar. Quero me redimir, e sinto que essa é a hora.
+
+Não estou tentando te forçar a nada. É só um pedido sincero para que você me dê uma oportunidade de mostrar que eu mudei. Eu reconheço a imaturidade que eu tinha na época do nosso relacionamento, mas hoje já não sou mais aquela pessoa.
+
+Eu sinto saudades dos momentos que a gente passava juntos, das calls, das vezes que jogávamos e assistíamos coisas juntos. Quando voltamos a nos falar, mesmo que por pouco tempo, eu fiquei muito feliz de verdade. Aquele dia que assistimos juntos foi especial pra mim.
+
+Eu só queria que você soubesse o quão eu acho você maravilhosa e uma garota que já me fez muito feliz. Você já me tirou tantas risadas e me trouxe alegria em dias que eu estava mal. Eu gostava tanto de quando íamos call enquanto eu ia para escola e até mesmo quando eu chegava. Lembro até hoje daquele dia que a gente estava em call e você me zoou porque minha vó falou que eu não tinha tomado banho KKKKKKKKK. Eu sinto saudades desse tempo e faria de tudo pra voltar nele.
+
+Você sempre me chamava de "troxo" e eu achava você tão fofa por isso. Eu acho engraçado o jeito que você manda foto de qualquer coisa do nada e consegue tornar isso engraçado.
+
+Eu de verdade quero voltar a falar contigo lara. Eu vejo você no chat e sinto uma dor no peito em saber que eu fui moleque e te perdi. Você era uma benção na minha vida. Você tem uma voz linda, olhos marrons que refletem a garota gentil, bela e incrível que você é. Seu sorriso é tão lindo que minha felicidade era ingênua quando eu me perdia nas fotos que você me mandava.
+
+Lembro quando você fez aquele banner do Subaru e da Emilia sabendo que eu gostava deles. Eu amei e você não tem noção do quanto eu fiquei feliz com esse presente. Você iluminava até os dias mais sombrios da minha vida com suas mensagens, e isso é a sua personalidade e o seu jeito carinhoso com aqueles que são próximos de você.
+
+Eu não me arrependo nenhum pouco de ter te chamado para jogar roblox comigo naquele dia. Lembro de todos os detalhes de quando jogamos o jogo de terror da Hello Kitty, até mesmo de quando sua mãe aparecia na call brigando contigo KKKKK. Eu não imaginava que daquele dia pra frente eu seria o garoto mais feliz e sortudo desse mundo.
+
+Lembro quando brincavam que éramos um casal na KST. Eu discordava, mas ficava muito alegre por dentro e torcia pra isso acontecer cada dia que passava.
+
+<div class="final">
+Se um dia você me der outra chance, eu prometo ser a melhor versão de mim por nós dois.
+</div>
+
+</div>
+
+<script>
+let maxRosas = 15;
+
+function criarRosa() {
+    if (document.querySelectorAll(".rosa").length >= maxRosas) return;
+
+    const rosa = document.createElement("div");
+    rosa.className = "rosa";
+
+    rosa.innerHTML = `
+    <svg viewBox="0 0 64 64" width="100%" height="100%">
+        <path fill="#e6005c" d="M32 12c4-6 14-6 16 2 8 0 12 10 4 16 4 8-6 16-14 10-8 6-18-2-14-10-8-6-4-16 4-16 2-8 12-8 16-2z"/>
+        <circle cx="32" cy="32" r="6" fill="#99003d"/>
+    </svg>
+    `;
+
+    rosa.style.left = Math.random() * 100 + "vw";
+    rosa.style.width = (Math.random() * 25 + 25) + "px";
+    rosa.style.animationDuration = (Math.random() * 4 + 6) + "s";
+
+    document.body.appendChild(rosa);
+
+    rosa.addEventListener("animationend", () => {
+        rosa.remove();
+    });
+}
+
+setInterval(criarRosa, 800);
+</script>
+
+</body>
+</html>
